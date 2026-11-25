@@ -18,7 +18,6 @@ public class Bioskop02 {
         penonton[2][2] = "Koloneia";
         penonton[3][2] = "Leviticus";
 
-
         System.out.printf("%s \t %s\n", penonton[0][0], penonton[0][1], penonton[0][2]);
         System.out.printf("%s \t %s\n", penonton[1][0], penonton[1][1], penonton[1][2]);
         System.out.printf("%s \t %s\n", penonton[2][0], penonton[2][1], penonton[2][2]);
