@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Bioskop02",
+            "request": "launch",
+            "mainClass": "Bioskop02",
+            "projectName": "praktikum-daspro-02_e47c4d98"
+        },
+        {
+            "type": "java",
             "name": "P12Tugas202",
             "request": "launch",
             "mainClass": "P12Tugas202",
