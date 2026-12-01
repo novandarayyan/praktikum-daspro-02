@@ -1,5 +1,4 @@
 import java.util.Scanner;
-import java.util.Arrays;
 
 public class Bioskop02 {
     public static void main(String[] args) {
