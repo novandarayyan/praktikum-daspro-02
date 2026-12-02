@@ -21,11 +21,17 @@ public class BioskopWithScanner02 {
                     while (true) {
                         System.out.print("Masukkan nama:");
                         nama = input.nextLine();
-                        System.out.print("Masukkan baris:");
+                        System.out.print("Masukkan baris(1 - 4):");
                         baris = input.nextInt();
-                        System.out.print("Masukkan kolom:");
+                        System.out.print("Masukkan kolom(1 - 2):");
                         kolom = input.nextInt();
                         input.nextLine();
+
+                        if (baris >= 1 && baris <= penonton.length && kolom >= 1 && kolom <= penonton[0].length) {
+                            penonton[baris - 1][kolom - 1] = nama;
+                        } else {
+                            System.out.println("Kursi tidak tersedia! Nomor baris (1-4) atau kolom (1-2) melebihi batas.");
+                        }
 
                         penonton[baris - 1][kolom - 1] = nama;
 
