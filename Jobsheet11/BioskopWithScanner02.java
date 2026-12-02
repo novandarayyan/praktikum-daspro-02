@@ -17,28 +17,28 @@ public class BioskopWithScanner02 {
             input.nextLine();
 
             switch (menu) {
-                case 1: 
-                while (true) {
-            System.out.print("Masukkan nama:");
-            nama = input.nextLine();
-            System.out.print("Masukkan baris:");
-            baris = input.nextInt();
-            System.out.print("Masukkan kolom:");
-            kolom = input.nextInt();
-            input.nextLine();
+                case 1:
+                    while (true) {
+                        System.out.print("Masukkan nama:");
+                        nama = input.nextLine();
+                        System.out.print("Masukkan baris:");
+                        baris = input.nextInt();
+                        System.out.print("Masukkan kolom:");
+                        kolom = input.nextInt();
+                        input.nextLine();
 
-            penonton[baris - 1][kolom - 1] = nama;
+                        penonton[baris - 1][kolom - 1] = nama;
 
-            System.out.println("Input penonton lain? (y/n): ");
-            pilihan = input.nextLine();
+                        System.out.println("Input penonton lain? (y/n): ");
+                        pilihan = input.nextLine();
 
-            if (pilihan.equalsIgnoreCase("n")) {
-                break;
-            }
+                        if (pilihan.equalsIgnoreCase("n")) {
+                            break;
+                        }
 
-            System.out.println();
-        }
-               case 2:
+                        System.out.println();
+                    }
+                case 2:
                     System.out.println("\n--- Daftar Penonton ---");
                     for (int i = 0; i < penonton.length; i++) {
                         System.out.print("Baris ke-" + (i + 1) + ": ");
@@ -58,9 +58,7 @@ public class BioskopWithScanner02 {
                 default:
                     System.out.println("Pilihan menu tidak valid. Silakan pilih 1, 2, atau 3.");
                     break;
-        
-        
-
-        input.close();
+            }
+        }
     }
 }
