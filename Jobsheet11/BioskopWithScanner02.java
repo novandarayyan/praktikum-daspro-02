@@ -19,31 +19,38 @@ public class BioskopWithScanner02 {
             switch (menu) {
                 case 1:
                     while (true) {
-                        System.out.print("Masukkan nama:");
+                        System.out.print("Masukkan nama: ");
                         nama = input.nextLine();
-                        System.out.print("Masukkan baris(1 - 4):");
-                        baris = input.nextInt();
-                        System.out.print("Masukkan kolom(1 - 2):");
-                        kolom = input.nextInt();
-                        input.nextLine();
+                        while (true) {
+                            System.out.print("Masukkan baris (1-4): ");
+                            baris = input.nextInt();
+                            System.out.print("Masukkan kolom (1-2): ");
+                            kolom = input.nextInt();
+                            input.nextLine();
 
-                        if (baris >= 1 && baris <= penonton.length && kolom >= 1 && kolom <= penonton[0].length) {
-                            penonton[baris - 1][kolom - 1] = nama;
-                        } else {
-                            System.out.println("Kursi tidak tersedia! Nomor baris (1-4) atau kolom (1-2) melebihi batas.");
+                            if (baris >= 1 && baris <= penonton.length && kolom >= 1 && kolom <= penonton[0].length) {
+                                if (penonton[baris - 1][kolom - 1] != null) {
+                                    System.out.println("Peringatan: Kursi sudah terisi oleh "
+                                            + penonton[baris - 1][kolom - 1] + ". Silakan pilih baris dan kolom lain!");
+                                } else {
+                                    penonton[baris - 1][kolom - 1] = nama;
+                                    break;
+                                }
+                            } else {
+                                System.out.println(
+                                        "Kursi tidak tersedia! Nomor baris (1-4) atau kolom (1-2) melebihi batas. Silakan masukkan kembali!");
+                            }
                         }
 
-                        penonton[baris - 1][kolom - 1] = nama;
-
-                        System.out.println("Input penonton lain? (y/n): ");
+                        System.out.print("Input penonton lain? (y/n): ");
                         pilihan = input.nextLine();
 
                         if (pilihan.equalsIgnoreCase("n")) {
                             break;
                         }
-
-                        System.out.println();
                     }
+                    break;
+
                 case 2:
                     System.out.println("\n--- Daftar Penonton ---");
                     for (int i = 0; i < penonton.length; i++) {
