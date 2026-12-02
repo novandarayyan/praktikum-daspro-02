@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Numbers02",
+            "request": "launch",
+            "mainClass": "Numbers02",
+            "projectName": "praktikum-daspro-02_e47c4d98"
+        },
+        {
+            "type": "java",
             "name": "BioskopWithScanner02",
             "request": "launch",
             "mainClass": "BioskopWithScanner02",
