@@ -1,3 +1,7 @@
+# Notes for Jobsheet 12
+<img width="128" height="121" alt="no-bruh" src="https://github.com/user-attachments/assets/957ccceb-7072-4e9e-8d8b-29192fc8eb83" />
+
+
 # Notes for Jobsheet 11
 <img width="258" height="148" alt="image" src="https://github.com/user-attachments/assets/f0ac113c-7624-4736-8ab5-7224bdf6e1e1" />
 <br>"bro ada jobsheet baru"
