@@ -12,7 +12,5 @@ public class hitungNilaiMhs {
         String nama, status;
 
         input.close();
-
     }
-
 }
